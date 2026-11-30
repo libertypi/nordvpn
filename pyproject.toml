@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nordvpn"
+version = "0.1.0"
+description = "Retrieve NordVPN HTTPS proxy URLs and WireGuard configurations through NordVPN's API"
+readme = { file = "README.md", content-type = "text/markdown" }
+authors = [{ name = "David Pi", email = "libertypi@gmail.com" }, { name = "Claude" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/libertypi/nordvpn"
+Repository = "https://github.com/libertypi/nordvpn"
+
+[tool.setuptools]
+py-modules = ["nordvpn"]
